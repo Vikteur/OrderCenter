@@ -1,0 +1,10 @@
+services:
+  postgres-test:
+    image: postgres:17
+    container_name: ordercenter-db-test
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_DB: ordercenter_test
+      POSTGRES_USER: ordercenter
+      POSTGRES_PASSWORD: ordercenter

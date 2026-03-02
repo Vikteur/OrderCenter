@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: ordercenter-db
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: ordercenter
+      POSTGRES_USER: ordercenter
+      POSTGRES_PASSWORD: ordercenter
+    volumes:
+      - ordercenter-data:/var/lib/postgresql/data
+
+volumes:
+  ordercenter-data:
